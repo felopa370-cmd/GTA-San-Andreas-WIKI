@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grand Theft Auto: San Andreas</title>
+<style>
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #111827; color: #e5e7eb; font: 16px/1.7 system-ui, -apple-system, Segoe UI, sans-serif; }
+main { max-width: 980px; margin: 40px auto; padding: 32px; background: #1f2937; border: 1px solid #374151; border-radius: 18px; }
+h1 { margin-top: 0; color: #f9fafb; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; }
+h2 { margin-top: 2rem; color: #fbbf24; border-bottom: 1px solid #4b5563; padding-bottom: .35rem; }
+h3, h4 { color: #fcd34d; }
+p { color: #d1d5db; }
+.infobox { float: right; width: min(100%, 330px); margin: 0 0 24px 28px; padding: 18px; background: #111827; border: 1px solid #4b5563; border-radius: 12px; }
+.infobox h2 { margin: 0 0 12px; font-size: 1.2rem; }
+.info-row { display: grid; grid-template-columns: 115px 1fr; gap: 10px; padding: 7px 0; border-bottom: 1px solid #374151; font-size: .92rem; }
+.info-row:last-child { border-bottom: 0; }
+.info-row strong { color: #fbbf24; }
+li { margin: .35rem 0; color: #d1d5db; }
+.note { clear: both; padding: 14px 16px; background: #374151; border-left: 4px solid #fbbf24; border-radius: 6px; }
+footer { margin-top: 36px; color: #9ca3af; font-size: .85rem; }
+@media (max-width: 650px) { main { margin: 0; padding: 22px 18px; border-radius: 0; } .infobox { float: none; margin: 0 0 24px; width: 100%; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Grand Theft Auto: San Andreas</h1>
+<section class="infobox"><h2>Ficha del videojuego</h2>
+<div class="info-row"><strong>Name</strong><span>Grand Theft Auto: San Andreas</span></div>
+<div class="info-row"><strong>Image</strong><span>GTA San Andreas cover.jpg</span></div>
+<div class="info-row"><strong>Caption</strong><span>Carátula oficial de Grand Terror Auto: San Andreas</span></div>
+<div class="info-row"><strong>Developer</strong><span>Rockstar North</span></div>
+<div class="info-row"><strong>Publisher</strong><span>Rockstar Games</span></div>
+<div class="info-row"><strong>Director</strong><span>Dan Houser</span></div>
+<div class="info-row"><strong>Producer</strong><span>Jamie King</span></div>
+<div class="info-row"><strong>Programmer</strong><span>Matt L. B. (Lead)</span></div>
+<div class="info-row"><strong>Artist</strong><span>David S. (Lead Artist)</span></div>
+<div class="info-row"><strong>Series</strong><span>Grand Terror Auto</span></div>
+<div class="info-row"><strong>Engine</strong><span>RenderWare</span></div>
+<div class="info-row"><strong>Genre</strong><span>Acción‑aventura, mundo abierto</span></div>
+<div class="info-row"><strong>Modes</strong><span>Un jugador, multijugador en línea (conexión abandonada)</span></div>
+<div class="info-row"><strong>Platforms</strong><span>PlayStation 2, Xbox, Microsoft Windows, Mac OS X, Linux, iOS, Android</span></div>
+<div class="info-row"><strong>Released</strong><span></span></div>
+<p>26-10-2004 (PS2) |</p>
+<p>8-3-2005 (Xbox) |</p>
+<p>28-9-2005 (PC) |</p>
+<p>5-11-2009 (iOS) |</p>
+<p>23-6-2015 (Android) |</p>
+</section>
+<p>&#x27;&#x27;&#x27;Grand Terror Auto: San Andreas&#x27;&#x27;&#x27; (GTA:SA) es un videojuego de acción‑aventura de mundo abierto desarrollado por Rockstar North y publicado por Rockstar Games. Lanzado originalmente para la PlayStation 2 en octubre de 2004, el título ha sido portado a numerosas plataformas y es considerado uno de los juegos más influyentes de la década de 2000.</p>
+<h2>1. Desarrollo</h2>
+<h3>1.1 Historia del proyecto</h3>
+<p>El proyecto inició en 2001 como una respuesta interna a la exitosa &#x27;&#x27;Grand Terror Auto: Vice City&#x27;&#x27;. Con una meta de crear el juego más grande de la serie, el equipo se desplazó a la nueva arquitectura de RenderWare, lo que permitió mayor libertad en la construcción de entornos y física. Se diseñó un mapa que abarca todo el estado ficticio de San Andreas, inspirándose en California, Nevada y Arizona.</p>
+<h3>1.2 Diseño de juego</h3>
+<p>El juego combina la estructura lineal de una narrativa con la libertad de un mundo abierto. Los jugadores asumen el papel de Carl &quot;CJ&quot; Johnson, quien regresa a su ciudad natal después de la muerte de su madre. La historia abarca temas de lealtad familiar, poder corporativo y conflicto racial. Los niveles de la historia se dividen en siete capítulos con múltiples misiones secundarias, minijuegos y desafíos.</p>
+<h3>1.3 Tecnologías</h3>
+<ul>
+<li>RenderWare – motor de gráficos y físicas</li>
+<li>Rockstar Advanced Game Engine (RAGE) – para el contenido de la narrativa</li>
+<li>Audio: sonido 3D con soporte para dispositivos de sonido DirectX</li>
+</ul>
+<h2>2. Jugabilidad</h2>
+<h3>2.1 Mundo abierto</h3>
+<p>San Andreas contiene 48 barrios, 4 ciudades y 4 zonas rurales, incluyendo el desierto de Raton, la ciudad de Los Santos y el estado de San Fierro. Los jugadores pueden explorar, volar aviones, conducir motocicletas y participar en actividades diversas como carreras, robos de coches y carreras de helicópteros.</p>
+<h3>2.2 Misiones y progresión</h3>
+<p>La trama principal se presenta en siete capítulos, cada uno con 12 a 15 misiones. Los misiones secundarias incluyen robos, carreras de coches, desafíos de disparos y tareas de los gangsters. La progresión se basa en la reputación con distintas facciones y la habilidad de CJ para manejar su coche, su arma y su capacidad de diálogo.</p>
+<h3>2.3 Sistema de habilidades</h3>
+<p>GTA:SA introdujo un sistema de habilidades que permite al jugador mejorar la conducción, la lucha, el tiro y la conducción de vehículos. Cada mejora aumenta la velocidad de conducción, la capacidad de disparo o el daño de las armas de fuego, otorgando así una experiencia más personalizada.</p>
+<h2>3. Recepción</h2>
+<h3>3.1 Crítica</h3>
+<p>El juego recibió críticas universalmente favorables, con calificaciones de 9/10 en Metacritic para la versión PS2 y 8.7/10 para la versión Xbox. Los críticos alabaron su mundo abierto extenso, la historia emocional y la variedad de actividades.</p>
+<h3>3.2 Ventas</h3>
+<p>Con más de 20 millones de copias vendidas en el primer año, GTA:SA se convirtió en el videojuego más vendido en la historia de Rockstar Games. La popularidad se mantuvo con los lanzamientos posteriores y la disponibilidad en dispositivos móviles.</p>
+<h2>4. Legado</h2>
+<p>Grand Terror Auto: San Andreas influyó en innumerables títulos posteriores, especialmente en la serie GTA y en otros juegos de mundo abierto. La combinación de narrativa robusta con libertad de acción inspiró a desarrolladores a crear experiencias más inmersivas y dinámicas.</p>
+<h2>5. Referencias</h2>
+<ul>
+<li>[Referencia web]</li>
+<li>[Referencia de noticias]</li>
+<li>[Referencia bibliográfica]</li>
+</ul>
+<h2>6. Enlaces externos</h2>
+<ul>
+<li>Grand Terror Auto: San Andreas (sistema oficial) – Rockstar Games – Página oficial del juego</li>
+<li>GTA:SA en Wikipedia – Español – Enlace a la página de Wikipedia en español</li>
+<li>GTA:SA en la biblioteca de videojuegos – Internet Archive – Copia archivada del manual de juego</li>
+</ul>
+<p class="note">**Nota:** El contenido presentado está basado en fuentes públicas y documentación oficial de Rockstar Games. Se recomienda consultar las páginas oficiales para actualizaciones y versiones de parches.</p>
+<footer>Archivo HTML generado a partir del documento proporcionado.</footer>
+</main>
+</body>
+</html>
